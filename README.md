@@ -1,5 +1,7 @@
 # Flap Pilot (first version)
 
+**[Download the app](https://github.com/sotirisgkavos10-commits/flap-pilot/releases/latest/download/FlapPilot.apk)** (open this on your Android phone)
+
 ## Put it on your phone (Windows PC)
 1. Install Android Studio from developer.android.com/studio.
 2. Unzip this folder, then in Android Studio choose Open and pick the FlapPilot folder.
